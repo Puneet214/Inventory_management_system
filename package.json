@@ -1,0 +1,17 @@
+{
+  "name": "erp-inventory-management",
+  "version": "1.0.0",
+  "description": "Enterprise ERP-style Inventory Management System with real-world simulation, MySQL, and MongoDB",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client --legacy-peer-deps",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build:client": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
